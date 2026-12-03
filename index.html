@@ -56,7 +56,7 @@
           </p>
         </div>
 
-        <!-- Updated Hero Promo Card -->
+        <!-- Hero Promo Card -->
         <div class="hero-visual reveal" style="--delay: 340ms;">
           <div class="hero-promo-card">
             <span class="promo-pill">DECEMBER – JANUARY PROMO</span>
@@ -229,7 +229,7 @@
       </div>
     </section>
 
-    <!-- Updated Mid-Page Promo CTA Banner -->
+    <!-- Mid-Page Promo CTA Banner -->
     <section class="cta-banner">
       <div class="container cta-inner reveal" style="--delay: 100ms;">
         <div>
@@ -243,7 +243,7 @@
       </div>
     </section>
 
-    <!-- Updated Contact Section -->
+    <!-- Contact Section -->
     <section id="contact" class="section section-light">
       <div class="container contact-grid">
         <div class="contact-info reveal" style="--delay: 100ms;">
@@ -262,10 +262,14 @@
             <p class="meta-note">Jos, Nigeria • Working everywhere</p>
 
             <div class="contact-whatsapp-wrap">
-              <a href="#whatsapp" class="btn btn-whatsapp btn-sm" onclick="return false;">
+              <a
+                href="https://wa.me/2347062006684?text=Hi%20KALVIIRA%2C%20I%27d%20like%20to%20ask%20about%20a%20website."
+                class="btn btn-whatsapp btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 Chat on WhatsApp
               </a>
-              <p class="meta-note">WhatsApp contact coming soon</p>
             </div>
           </div>
         </div>
@@ -347,6 +351,7 @@
   </footer>
 
   <script>
+    // Replays gradual entrance animation on initial load & every scroll entry
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -361,7 +366,6 @@
     );
 
     document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-  </script>
 
     // Form feedback
     const form = document.getElementById("project-form");
