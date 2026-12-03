@@ -122,13 +122,19 @@
         <div class="cta-stack">
           <a href="index.html#contact" class="btn btn-primary">Start a conversation</a>
           <a href="promo.html" class="btn btn-navy-secondary">Explore the website promo</a>
-          <a href="#whatsapp" class="btn btn-whatsapp" onclick="return false;">Chat on WhatsApp</a>
-          <p class="cta-stack-note">WhatsApp contact coming soon</p>
+          <a
+            href="https://wa.me/2347062006684?text=Hi%20KALVIIRA%2C%20I%27d%20like%20to%20ask%20about%20a%20website."
+            class="btn btn-whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Chat on WhatsApp
+          </a>
         </div>
       </div>
 
       <div class="container">
-        <div class="footer-top reveal" style="--delay: 180ms;" style="padding-top: 32px;">
+        <div class="footer-top reveal" style="--delay: 180ms; padding-top: 32px;">
           <div class="brand">
             <span class="brand-text">
               <strong>KALVIIRA</strong>
@@ -151,7 +157,8 @@
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
+          } else {
+            entry.target.classList.remove("is-visible");
           }
         });
       },
