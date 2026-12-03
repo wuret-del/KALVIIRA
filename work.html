@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Work — KALVIIRA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="KALVIIRA Home">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span class="brand-text">
+          <strong>KALVIIRA</strong>
+          <small>CREATIVE TECHNOLOGY</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="work.html" class="active">Our work</a>
+        <a href="promo.html">Website promo</a>
+      </nav>
+
+      <a href="index.html#contact" class="btn btn-primary btn-sm">Let's talk</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero-subpage">
+      <div class="container">
+        <p class="eyebrow reveal" style="--delay: 80ms;">OUR WORK</p>
+        <h1 class="reveal" style="--delay: 200ms;">
+          Thoughtful design.<br />Purposeful digital experiences.
+        </h1>
+        <p class="lead reveal" style="--delay: 320ms;">
+          A place for the websites, interfaces and ideas we bring to life.
+        </p>
+      </div>
+    </section>
+
+    <!-- Design Showcase -->
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-header-row reveal" style="--delay: 80ms;">
+          <h2>Design showcase</h2>
+          <p class="header-tag">PROJECTS COMING SOON</p>
+        </div>
+
+        <div class="grid-2">
+          <!-- Project 1: ShopCity -->
+          <article class="showcase-item reveal" style="--delay: 140ms;">
+            <div class="mockup-frame">
+              <div>
+                <div class="shopcity-top">
+                  <span class="shopcity-logo">ShopCity</span>
+                  <span style="color:#64748b;font-size:0.65rem;">Search products...</span>
+                </div>
+                <div class="shopcity-bar">All Departments • Groceries • Electronics • Fashion</div>
+                <div class="shopcity-hero">
+                  <h4>Welcome to ShopCity</h4>
+                  <p>From fresh groceries to the latest electronics. Everything you need, all in one place.</p>
+                  <span class="shopcity-btn">Explore Deals</span>
+                </div>
+              </div>
+              <div class="shopcity-foot">
+                <span>Featured Items</span>
+                <span style="color:#64748b;font-weight:400;">30 items found</span>
+              </div>
+            </div>
+            <h3>An E-Commerce website</h3>
+            <p>For the sale of items for e-commerce operators</p>
+          </article>
+
+          <!-- Project 2: Adashe App -->
+          <article class="showcase-item reveal" style="--delay: 280ms;">
+            <div class="mockup-frame adashe-mock">
+              <div class="adashe-header">
+                <strong>How Adashe works</strong>
+                <span>Simple steps. Big impact.</span>
+              </div>
+              <div class="adashe-steps">
+                <div class="adashe-step"><b>01</b>Create your circle</div>
+                <div class="adashe-step"><b>02</b>Contribute together</div>
+                <div class="adashe-step"><b>03</b>Track progress</div>
+                <div class="adashe-step"><b>04</b>Manage payouts</div>
+              </div>
+              <div class="adashe-bottom">
+                <div class="adashe-list">
+                  <strong>Why Adashe?</strong>
+                  • Less confusion<br />
+                  • More transparency<br />
+                  • Built for groups
+                </div>
+                <div class="adashe-photo-box">YOUR COMMUNITY PHOTO</div>
+              </div>
+            </div>
+            <h3>Adashe App</h3>
+            <p>An App designed with the same adashe/ajo format done now but digitally</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Dark CTA & Footer -->
+    <section class="dark-cta-section">
+      <div class="container dark-cta-grid reveal" style="--delay: 100ms;">
+        <div>
+          <h2>Have something in mind?</h2>
+          <p>Let's make your next website a project worth sharing.</p>
+        </div>
+
+        <div class="cta-stack">
+          <a href="index.html#contact" class="btn btn-primary">Start a conversation</a>
+          <a href="promo.html" class="btn btn-navy-secondary">Explore the website promo</a>
+          <a href="#whatsapp" class="btn btn-whatsapp" onclick="return false;">Chat on WhatsApp</a>
+          <p class="cta-stack-note">WhatsApp contact coming soon</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="footer-top reveal" style="--delay: 180ms;" style="padding-top: 32px;">
+          <div class="brand">
+            <span class="brand-text">
+              <strong>KALVIIRA</strong>
+            </span>
+          </div>
+          <a href="mailto:hello@kalviira.com" class="footer-email">hello@kalviira.com</a>
+        </div>
+
+        <div class="footer-bottom reveal" style="--delay: 240ms;">
+          <p>© 2026 KALVIIRA. All rights reserved.</p>
+          <p>Jos, Nigeria • Working everywhere</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+    );
+
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
