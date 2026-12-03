@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Promo — KALVIIRA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="KALVIIRA Home">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span class="brand-text">
+          <strong>KALVIIRA</strong>
+          <small>CREATIVE TECHNOLOGY</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="work.html">Our work</a>
+        <a href="promo.html" class="active">Website promo</a>
+      </nav>
+
+      <a href="index.html#contact" class="btn btn-primary btn-sm">Let's talk</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow reveal" style="--delay: 80ms;">DECEMBER – JANUARY WEBSITE PROMO</p>
+          <h1 class="reveal" style="--delay: 200ms;">A new year.<br />A new home online.</h1>
+          <p class="lead reveal" style="--delay: 320ms;">
+            Give your business a place to be found, understood and contacted. Let's turn
+            your next website into a meaningful first impression.
+          </p>
+          <div class="hero-actions reveal" style="--delay: 440ms;">
+            <a href="index.html#contact" class="btn btn-primary">Discuss my website</a>
+            <a href="work.html" class="btn btn-outline-dark">Explore our work</a>
+          </div>
+        </div>
+
+        <div class="promo-price-card reveal" style="--delay: 340ms;">
+          <p class="promo-card-label">YOUR WEBSITE STARTS HERE FOR AS LOW AS</p>
+          <p class="promo-price">₦70,000</p>
+          <p class="promo-price-sub">Starting price • tailored to your scope</p>
+
+          <div class="promo-tier-box">
+            <strong>Planning around ₦100,000?</strong>
+            <p>
+              Share your goals and budget. We'll recommend a scope that fits.
+            </p>
+          </div>
+
+          <p class="promo-card-foot">Your final quote is agreed before work begins.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How the Promo Works -->
+    <section class="section section-light">
+      <div class="container">
+        <p class="eyebrow reveal" style="--delay: 60ms;">HOW THE PROMO WORKS</p>
+        <h2 class="reveal" style="--delay: 150ms;">From "I need a website" to a clear plan.</h2>
+
+        <div class="grid-3">
+          <article class="card card-soft reveal" style="--delay: 120ms;">
+            <p class="card-tag">01</p>
+            <h3>Tell us about your business</h3>
+            <p>
+              Share what you do, who you serve and what you need your website to achieve.
+            </p>
+          </article>
+
+          <article class="card card-soft reveal" style="--delay: 240ms;">
+            <p class="card-tag">02</p>
+            <h3>Agree on the right scope</h3>
+            <p>
+              We'll discuss the pages, features and budget, then confirm your quote.
+            </p>
+          </article>
+
+          <article class="card card-soft reveal" style="--delay: 360ms;">
+            <p class="card-tag">03</p>
+            <h3>Bring your website to life</h3>
+            <p>
+              Once the details are agreed, we move into design and development together.
+            </p>
+          </article>
+        </div>
+
+        <div class="promo-footnote reveal" style="--delay: 320ms;">
+          <strong>A clear quote. No assumptions.</strong>
+          <p>
+            Pages, features, domain, hosting and delivery timing are confirmed in your quote.
+            The ₦70,000 figure is a starting price, not a fixed price for every website.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Dark CTA & Footer -->
+    <section class="dark-cta-section">
+      <div class="container dark-cta-grid reveal" style="--delay: 100ms;">
+        <div>
+          <h2>Let's get your business online.</h2>
+          <p>Tell us what you have in mind. We'll help you choose the next step.</p>
+        </div>
+
+        <div class="cta-stack">
+          <a href="index.html#contact" class="btn btn-primary">Start a conversation</a>
+          <a
+            href="https://wa.me/2347062006684?text=Hi%20KALVIIRA%2C%20I%27d%20like%20to%20ask%20about%20a%20website."
+            class="btn btn-whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="footer-top reveal" style="--delay: 180ms; padding-top: 32px;">
+          <div class="brand">
+            <span class="brand-text">
+              <strong>KALVIIRA</strong>
+            </span>
+          </div>
+          <a href="mailto:hello@kalviira.com" class="footer-email">hello@kalviira.com</a>
+        </div>
+
+        <div class="footer-bottom reveal" style="--delay: 240ms;">
+          <p>© 2026 KALVIIRA. All rights reserved.</p>
+          <p>Jos, Nigeria • Working everywhere</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+          } else {
+            entry.target.classList.remove("is-visible");
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+    );
+
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
