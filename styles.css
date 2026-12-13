@@ -629,8 +629,9 @@ h3 {
 
 .work-card-dark h3 {
   color: #ffffff;
-  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
   line-height: 1.2;
+  min-height: 2.4em;
 }
 
 .work-card-light {
@@ -639,8 +640,9 @@ h3 {
 }
 
 .work-card-light h3 {
-  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
   line-height: 1.2;
+  min-height: 2.4em;
 }
 
 .work-meta {
@@ -658,6 +660,7 @@ h3 {
 .work-submeta {
   margin: 18px 0 0;
   font-size: 0.7rem;
+  line-height: 1.4;
   letter-spacing: 0.1em;
   opacity: 0.7;
 }
@@ -1245,12 +1248,10 @@ h3 {
     grid-auto-rows: auto;
   }
 
-  .grid-2 > * {
-    height: auto;
-  }
-
+  .grid-2 > *,
   .work-card {
     height: auto;
+    min-height: 220px;
   }
 
   .hero-visual,
